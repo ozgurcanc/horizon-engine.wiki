@@ -52,11 +52,26 @@ specifies layer of the GameObject.
 * ### AddComponent
 `public T AddComponent<T>()`
 
-Add a component to the GameObject.
+Add T component to the GameObject.
 
 * ### RemoveComponent
 `public T AddComponent<T>()`
 
-Remove a component of the GameObject.
+Remove T component of the GameObject.
+
+* ### GetComponent
+`public T GetComponent<T>()`
+
+Returns T component if the GameObject has, return null if it does not.
+
+* ### GetChild
+`public GameObject GetChild(int index)`
+
+Returns child object by index. Returns null, if it has no child or index is greater than child count.
+
+* ### GetChild
+`public GameObject GetChild(string name)`
+
+Returns first child object by name. Returns null, if it has no child or has no child with that name.
 
 
