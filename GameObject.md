@@ -4,64 +4,64 @@ Base class for all objects in a scene.
 * ### activeInHierarchy 
 `public bool activeInHierarchy (ReadOnly)`
 
-specifies whether the GameObject is active in the scene.
+specifies whether the game object is active in the scene.
 
 * ### activeSelf
 `public bool activeSelf`
 
-specifies whether the GameObject is active in locally in the scene.
+specifies whether the game object is active in locally in the scene.
 
 * ### childCount 
 `public int childCount (ReadOnly)`
 
-specifies number of children the GameObject has.
+specifies number of children the game object has.
 
 * ### position
 `public Vector2 position`
 
-specifies position of the GameObject in world space.
+specifies position of the game object in world space.
 
 * ### rotation
 `public float rotation`
 
-specifies rotation of the GameObject in world space.
+specifies rotation of the game object in world space.
 
 * ### size
 `public Vector2 size`
 
-specifies size of the GameObject in world space.
+specifies size of the game object in world space.
 
 * ### parent
 `public GameObject parent`
 
-specifies parent of the GameObject. 
+specifies parent of the game object. 
 
 * ### name
 `public string name`
 
-specifies name the GameObject. 
+specifies name the game object. 
 
 * ### layer
 `public Layer layer`
 
-specifies layer of the GameObject. 
+specifies layer of the game object. 
 
 ## Methods
 
 * ### AddComponent
 `public T AddComponent<T>()`
 
-Add T component to the GameObject.
+Add T component to the game object.
 
 * ### RemoveComponent
 `public T AddComponent<T>()`
 
-Remove T component of the GameObject.
+Remove T component of the game object.
 
 * ### GetComponent
 `public T GetComponent<T>()`
 
-Returns T component if the GameObject has, return null if it does not.
+Returns T component if the game object has, return null if it does not.
 
 * ### GetChild
 `public GameObject GetChild(int index)`
