@@ -4,47 +4,47 @@ Base class for all objects in a scene.
 * ### activeInHierarchy 
 `public bool activeInHierarchy (ReadOnly)`
 
-specifies whether the game object is active in the scene.
+Specifies whether the game object is active in the scene.
 
 * ### activeSelf
 `public bool activeSelf`
 
-specifies whether the game object is active in locally in the scene.
+Specifies whether the game object is active in locally in the scene.
 
 * ### childCount 
 `public int childCount (ReadOnly)`
 
-specifies number of children the game object has.
+Specifies number of children the game object has.
 
 * ### position
 `public Vector2 position`
 
-specifies position of the game object in world space.
+Specifies position of the game object in world space.
 
 * ### rotation
 `public float rotation`
 
-specifies rotation of the game object in world space.
+Specifies rotation of the game object in world space.
 
 * ### size
 `public Vector2 size`
 
-specifies size of the game object in world space.
+Specifies size of the game object in world space.
 
 * ### parent
 `public GameObject parent`
 
-specifies parent of the game object. 
+Specifies parent of the game object. 
 
 * ### name
 `public string name`
 
-specifies name the game object. 
+Specifies name the game object. 
 
 * ### layer
 `public Layer layer`
 
-specifies layer of the game object. 
+Specifies layer of the game object. 
 
 ## Methods
 
