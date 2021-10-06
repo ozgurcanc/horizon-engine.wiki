@@ -44,7 +44,7 @@ specifies layer of the GameObject.
 
 Add a component to the GameObject.
 
-### RemoveComponent
+* ### RemoveComponent
 `public T AddComponent<T>()`
 
 Remove a component of the GameObject.
