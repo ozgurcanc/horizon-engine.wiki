@@ -1,4 +1,3 @@
-# GameObject
 Base class for all objects in a scene.
 ## Properties
 
