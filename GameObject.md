@@ -66,11 +66,24 @@ Returns T component if the GameObject has, return null if it does not.
 * ### GetChild
 `public GameObject GetChild(int index)`
 
-Returns child object by index. Returns null, if it has no child or index is greater than child count.
+Returns child game object by index. Returns null, if it has no child or index is greater than child count.
 
-* ### GetChild
 `public GameObject GetChild(string name)`
 
-Returns first child object by name. Returns null, if it has no child or has no child with that name.
+Returns first child game object by name. Returns null, if it has no child or has no child with that name.
 
+* ### DetachChildren
+`public void DetachChildren()`
+
+Unparents all child game objects.
+
+* ### IsChildOf
+`public bool IsChildOf(GameObject parent)`
+
+Returns whether it is child of given game object.
+
+* ### DontDestroyOnLoad
+`public void DontDestroyOnLoad()`
+
+Makes the game object do not destroy while changing scenes.
 
