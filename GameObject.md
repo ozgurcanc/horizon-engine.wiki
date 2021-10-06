@@ -47,7 +47,7 @@ specifies name the GameObject.
 
 specifies layer of the GameObject. 
 
-## **Methods**
+## _Methods_
 
 * ### AddComponent
 `public T AddComponent<T>()`
