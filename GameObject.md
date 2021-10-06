@@ -2,45 +2,55 @@
 Base class for all objects in a scene.
 ## Properties
 
-* **public bool activeInHierarchy (ReadOnly)**
+* ### activeInHierarchy 
+`public bool activeInHierarchy (ReadOnly)`
 
 specifies whether the GameObject is active in the scene.
 
-* **public bool activeSelf**
+* ### activeSelf
+`public bool activeSelf`
 
 specifies whether the GameObject is active in locally in the scene.
 
-* **public int childCount (ReadOnly)**
+* ### childCount 
+`public int childCount (ReadOnly)`
 
 specifies number of children the GameObject has.
 
-* **public Vector2 position**
+* ### position
+`public Vector2 position`
 
 specifies position of the GameObject in world space.
 
-* **public float rotation**
+* ### rotation
+`public float rotation`
 
 specifies rotation of the GameObject in world space.
 
-* **public Vector2 size**
+* ### size
+`public Vector2 size`
 
 specifies size of the GameObject in world space.
 
-* **public GameObject parent**
+* ### parent
+`public GameObject parent`
 
 specifies parent of the GameObject. 
 
-* **public string name**
+* ### name
+`public string name`
 
 specifies name the GameObject. 
 
-* **public Layer layer**
+* ### layer
+`public Layer layer`
 
 specifies layer of the GameObject. 
 
 ## Methods
 
-* **public T AddComponent<T>()**
+* ### AddComponent
+`public T AddComponent<T>()`
 
 Add a component to the GameObject.
 
