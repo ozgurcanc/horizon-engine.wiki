@@ -30,8 +30,22 @@ specifies size of the GameObject in world space.
 
 specifies parent of the GameObject. 
 
-* **public GameObject parent**
+* **public string name**
 
-specifies parent of the GameObject. 
+specifies name the GameObject. 
+
+* **public Layer layer**
+
+specifies layer of the GameObject. 
+
+## Methods
+
+* **public T AddComponent<T>()**
+
+Add a component to the GameObject.
+
+### `public void RemoveComponent<T>()`
+
+Remove a component of the GameObject.
 
 
