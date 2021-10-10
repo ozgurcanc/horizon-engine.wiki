@@ -8,9 +8,9 @@ Name of the asset.
 * ### width
 `public int width`
 
-Width of the texture in pixels.
+Width of the texture in pixels. (ReadOnly)
 
 * ### height
 `public int height`
 
-Height of the texture in pixels.
+Height of the texture in pixels. (ReadOnly)
