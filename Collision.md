@@ -10,7 +10,7 @@ Collider that the gameobject contact. (ReadOnly)
 
 Normal of the contact point. (ReadOnly)
 
-* ### dopplerScale
+* ### contactPoint
 `public Vector2 contactPoint`
 
 Contact point in world space. (ReadOnly)
